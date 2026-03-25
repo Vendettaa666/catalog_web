@@ -1,0 +1,14 @@
+# Laravel
+backend/vendor
+backend/node_modules
+backend/.env
+backend/storage/*.key
+
+# Next.js
+frontend/node_modules
+frontend/.next
+frontend/.env.local
+
+# General
+.DS_Store
+Thumbs.db
